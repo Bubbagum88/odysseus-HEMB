@@ -14,7 +14,7 @@ Move day-to-day AI work onto a self-hosted Odysseus running Ajax, its local 9B m
 ## Status
 
 - This is a fork of [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus), on the `dev` branch. Apart from this file it has no changes of its own.
-- Updated on 2027-01-01 to upstream `dev` at `e88ca4a31`, which is release 1.0.4 plus seven later fixes.
+- Synced with upstream `dev` twice on 2027-01-01, most recently at `21a55070c`, which is newer than release 1.0.4.
 - It now has Ajax's engine, the Ajax Router starter and the one-click Cookbook setup. None of it has been run on this copy yet.
 - GitHub Issues is turned off on this fork.
 - **(confirm)** No running copy has been set up yet.
@@ -28,8 +28,8 @@ Move day-to-day AI work onto a self-hosted Odysseus running Ajax, its local 9B m
 
 Ajax and a GitHub connection, checked in this code without a live model:
 
-- **Router off** (the default without an NVIDIA GPU or Apple Silicon): Ajax is offered the connection on every request, and each call needs approval.
-- **Router on**: it is offered only when the message uses a word such as "integration". "What's open on HEMB?" does not reach it. This needs a fix before relying on the router.
+- **Router off** (the default on a PC without a supported graphics card): Ajax is offered the connection on every request, and each call needs approval.
+- **Router on**: the connection is available on every request, but Ajax is shown it only when the router picks `api_call`. Whether it does that for "What's open on HEMB?" is untested. Upstream fixed an earlier bug here in #7686.
 
 ## Decisions
 
