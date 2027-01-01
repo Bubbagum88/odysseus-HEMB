@@ -14,10 +14,10 @@ Move day-to-day AI work onto a self-hosted Odysseus running Ajax, its local 9B m
 ## Status
 
 - This is a fork of [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus), on the `dev` branch. Apart from this file it has no changes of its own.
-- The code is from 2026-12-21. On 2027-01-01 that was 818 commits behind upstream `dev` and 812 behind release 1.0.4. Updating has no conflicts.
-- **It cannot run Ajax as released yet.** Ajax's engine, the Ajax Router starter and the one-click Cookbook setup all arrived upstream after that date.
+- Updated on 2027-01-01 to upstream `dev` at `e88ca4a31`, which is release 1.0.4 plus seven later fixes.
+- It now has Ajax's engine, the Ajax Router starter and the one-click Cookbook setup. None of it has been run on this copy yet.
 - GitHub Issues is turned off on this fork.
-- **(confirm)** Nobody has recorded running this copy.
+- **(confirm)** No running copy has been set up yet.
 
 ## What Odysseus has for the two goals
 
@@ -26,7 +26,7 @@ Move day-to-day AI work onto a self-hosted Odysseus running Ajax, its local 9B m
 | Project management | Chat folders, checklists with due dates, calendar, scheduled agent tasks. Database tables for projects. | Any screen to create or view a project; boards; milestones |
 | GitHub | A generic API connection (`api_call`) with presets for Gitea and others | A GitHub preset |
 
-Ajax and a GitHub connection, checked against upstream `dev` code without a live model:
+Ajax and a GitHub connection, checked in this code without a live model:
 
 - **Router off** (the default without an NVIDIA GPU or Apple Silicon): Ajax is offered the connection on every request, and each call needs approval.
 - **Router on**: it is offered only when the message uses a word such as "integration". "What's open on HEMB?" does not reach it. This needs a fix before relying on the router.
@@ -44,12 +44,11 @@ Ajax and a GitHub connection, checked against upstream `dev` code without a live
 
 ## Next
 
-1. Update this fork to upstream `dev`. It is ahead of release 1.0.4 by seven fixes, including one that gives Ajax the same approval checks as other models.
-2. Run it, launch Ajax from Cookbook, and try a few real tasks as a baseline.
-3. Turn on GitHub Issues for this fork.
-4. Add a GitHub preset, modelled on the Gitea one, with a token limited to chosen repositories.
-5. Test: can Ajax reliably answer "what's open on HEMB?"
-6. If it can, build a project page. Decide first between a board fed by GitHub Issues and adapting the Projects work in [JGW3's fork](https://github.com/JGW3/odysseus-jgw3-fork/tree/wip/projects).
+1. Run it, launch Ajax from Cookbook, and try a few real tasks as a baseline.
+2. Turn on GitHub Issues for this fork.
+3. Add a GitHub preset, modelled on the Gitea one, with a token limited to chosen repositories.
+4. Test: can Ajax reliably answer "what's open on HEMB?"
+5. If it can, build a project page. Decide first between a board fed by GitHub Issues and adapting the Projects work in [JGW3's fork](https://github.com/JGW3/odysseus-jgw3-fork/tree/wip/projects).
 
 ## Rules
 
